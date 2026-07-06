@@ -148,17 +148,6 @@
 
 </p>
 
----
-
-# 🔥 GitHub Contribution Snake
-
-> **Note:** This animation works after you add the GitHub Action workflow.
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/akshitakatna/akshitakatna/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation"/>
-
-</p>
 
 ---
 
